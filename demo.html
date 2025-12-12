@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Viewer</title>
+    <style>
+        body { margin: 0; padding: 0; }
+        #pdf-viewer {
+            width: 100%;
+            height: 100vh;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div style="
+    width: 750px;
+    height: 750px;
+    overflow-y: scroll;
+    border: 1px solid #aaa;
+    align-items: center;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    
+">
+    <iframe 
+        src="assets/Java_Complete_Notes.pdf" 
+        style="width:100%; height:100%; border:none;">
+    </iframe>
+</div>
+
+</body>
+</html>
